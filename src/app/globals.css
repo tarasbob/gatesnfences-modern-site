@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-charcoal: #1A1A2E;
+  --color-charcoal-light: #2D2D44;
+  --color-gold: #C9A96E;
+  --color-gold-light: #D4BA85;
+  --color-gold-dark: #B8944D;
+  --color-cream: #FAF8F5;
+  --color-warm-gray: #F5F3F0;
+  --font-sans: var(--font-inter);
+  --font-serif: var(--font-playfair);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ffffff;
+  color: #171717;
+}
